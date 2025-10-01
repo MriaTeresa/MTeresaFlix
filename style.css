@@ -1,0 +1,60 @@
+body{
+    color: white;
+    background: rgb(255, 221, 238);
+    margin: 0px;
+    font-family: "Red Hat Display", sans-serif;
+    margin-bottom: 100px;
+}
+
+header{
+    border-bottom: solid 2px rgb(78, 9, 66);
+    padding: 20px;
+    font-size: 32px;
+    color:rgb(110, 37, 99);
+}
+.chamada {
+    background: rgb(110,33,99);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+    margin-right: 20px;
+}
+h1{
+    font-size: 40px;
+}
+p{
+    font-size: 20px;
+}
+
+
+
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+
+.categoria-videos img {
+    opacity: 0.5;
+    height: 200px;
+}
+
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 1px solid rgb(82, 14, 84);
+}
+
+.categoria h2 {
+    color:rgb(92, 17, 81);
+}
